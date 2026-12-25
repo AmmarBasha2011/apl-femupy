@@ -1,0 +1,20 @@
+{
+  "name": "femupy",
+  "package": "femupy",
+  "version": "1.0.0",
+  "title": "مكتبة femupy للغة APL",
+  "description": "مكتبة femupy للغة APL. كلمات عربية للغة APL تلف حزمة femupy.",
+  "entry": "femupy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "femupy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "femupy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-femupy"
+}
